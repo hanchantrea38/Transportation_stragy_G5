@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transportation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/stransportation/css/style.css">
+</head>
+
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-route"></i>
+                </div>
+                <div class="logo-text">Transit<span>Flow</span></div>
+            </a>
+            <label for="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </label>
+
+            <!-- Navigation Menu -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/stransportation/pages/stategy.html" class="nav-link">Strategy</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/stransportation/pages/service.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/stransportation/pages/about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/stransportation/pages/contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero-section" id="home">
+        <div class="container hero-content">
+            <h1>Smart Transportation For Modern Cities</h1>
+            <p>TransitFlow connects you with reliable, efficient, and sustainable transportation options. Book rides,
+                track shipments, and manage logistics all in one platform.</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary">Book a Ride Now</a>
+                <a href="#services" class="btn btn-secondary">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+
+            <!-- Tab Navigation -->
+            <div class="services-tabs">
+                <input type="radio" id="tab1" name="services-tabs" class="tab-input" checked>
+                <label for="tab1" class="tab-label">Passenger</label>
+
+                <input type="radio" id="tab2" name="services-tabs" class="tab-input">
+                <label for="tab2" class="tab-label">Logistics</label>
+
+                <input type="radio" id="tab3" name="services-tabs" class="tab-input">
+                <label for="tab3" class="tab-label">Corporate</label>
+
+                <!-- Tab 1 Content -->
+                <div class="tab-content" id="content1">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-taxi"></i>
+                            </div>
+                            <h3>Ride Hailing</h3>
+                            <p>Quick and reliable ride-hailing service with professional drivers and real-time tracking.
+                            </p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-bus"></i>
+                            </div>
+                            <h3>City Transit</h3>
+                            <p>Efficient public transportation routes and schedules with live arrival updates.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-bicycle"></i>
+                            </div>
+                            <h3>Bike Sharing</h3>
+                            <p>Access to bike-sharing stations across the city for short, eco-friendly trips.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2 Content -->
+                <div class="tab-content" id="content2">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <h3>Local Delivery</h3>
+                            <p>Fast and secure local delivery services for packages and goods of all sizes.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h3>Express Shipping</h3>
+                            <p>Priority handling and faster processing than standard shipping</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <h3>Warehouse Logistics</h3>
+                            <p>Comprehensive warehousing and inventory management solutions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3 Content -->
+                <div class="tab-content" id="content3">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Employee Transport</h3>
+                            <p>Dedicated transportation solutions for corporate employees and staff.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <h3>Business Travel</h3>
+                            <p>Premium travel arrangements for business professionals and executives.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>Carpooling</h3>
+                            <p>Reduce your carbon footprint by sharing rides with others traveling the same route.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about-section" id="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2 class="section-title">About TransitFlow</h2>
+                <p>TransitFlow is a comprehensive transportation platform founded in 2020 with a mission to
+                    revolutionize city mobility. We believe in creating seamless, efficient, and sustainable
+                    transportation solutions for modern cities.</p>
+                <p>Our platform integrates multiple transportation modes into a single, user-friendly interface, making
+                    it easier than ever to move people and goods across the city.</p>
+                <p>With a focus on innovation and sustainability, we're committed to reducing traffic jam,
+                    lowering carbon emissions, and improving the quality of city life.</p>
+                <a href="/stransportation/pages/contact.html" class="btn btn-primary" style="margin-top: 1.5rem;">Get In Touch</a>
+            </div>
+            <div class="about-image">
+                <!-- Using Unsplash placeholder image for transportation -->
+                <div
+                    style="width: 100%; height:300px; background: linear-gradient(135deg,), url(https://camboticket.com/blog/wp-content/uploads/2024/09/bus-cambodia-edited.jpg); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <div class="logo-text">Transit<span>Flow</span></div>
+                </a>
+                <p style="margin-top: 1rem; color: rgba(255, 255, 255, 0.7);">Smart transportation solutions for modern
+                    cities.</p>
+                <div class="social-links">
+                    <a href="#https://www.facebook.com/" class="social-icon" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#https://github.com" class="social-icon" aria-label="Github">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#https://www.youtube.com/" class="social-icon" aria-label="Youtube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#https://www.linkedin.com/" class="social-icon" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="/stransportation/pages/stategy.html">Strategy</a></li>
+                    <li><a href="/stransportation/pages/service.html">Services</a></li>
+                    <li><a href="/stransportation/pages/about.html">About Us</a></li>
+                    <li><a href="/stransportation/pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 0.5rem;">
+                    <i class="fas fa-map-marker-alt" style="margin-right: 0.5rem;"></i> Sangkat Tek Thla, Khan
+                    <Ri:viewport>ussey Keo, Phnom Penh</Ri:viewport>
+                </p>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 0.5rem;">
+                    <i class="fas fa-phone" style="margin-right: 0.5rem;"></i> (+855) 81 906 064
+                </p>
+                <p style="color: rgba(255, 255, 255, 0.7);">
+                    <i class="fas fa-envelope" style="margin-right: 0.5rem;"></i> Transitflow@gmail.com
+                </p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 TransitFlow. All rights reserved. | Designed for modern transportation solutions.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

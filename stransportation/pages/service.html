@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Transportation Services</title>
+    <!-- <link rel="stylesheet" href="/stransportation/css/service.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- <link rel="stylesheet" href="../css/service.css"> -->
+     <!-- <link rel="stylesheet" href="/stransportation/css/service.css"> -->
+    <link rel="stylesheet" href="../css/service.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-route"></i>
+                </div>
+                <div class="logo-text">Transit<span>Flow</span></div>
+            </a>
+            <label for="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </label>
+
+            <!-- Navigation Menu -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="/index.html" class="nav-link ">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/stransportation/pages/stategy.html" class="nav-link">Strategy</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/stransportation/pages/service.html" class="nav-link active">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="./about.html" class="nav-link">About</a>
+                    <!-- <a href="/stransportation/css/about.css" class="nav-link">About</a> -->
+                </li>
+                <li class="nav-item">
+                    <a href="/stransportation/pages/contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Smart <span>Transportation</span> Solutions for Modern Cities</h1>
+            <p class="hero-subtitle">Reliable and efficient transportation for both businesses and individuals. We make every trip safe, timely, and hassle-free.</p>
+            <a href="#booking" class="hero-cta">Book Your Ride</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title">Our Transportation Services</h2>
+        <p class="section-subtitle">Whether you need goods delivered or require passenger transport, we've got you covered.</p>
+        
+        <div class="services-grid">
+            <!-- Goods Delivery -->
+            <div class="service-card">
+                <div class="service-icon">📦</div>
+                <h3>Goods Delivery</h3>
+                <p>Fast delivery services for small and large items. We ensure your goods arrive safely and on time.</p>
+                <ul class="service-list">
+                    <li>Same-day delivery</li>
+                    <li>Inter-city shipping</li>
+                    <li>Heavy item transport</li>
+                    <li>Small and large parcel handling</li>
+                    <li>E-commerce delivery support</li>
+                    <li>Heavy item assistance</li>
+                </ul>
+            </div>
+
+            <!-- Passenger Transport -->
+            <div class="service-card">
+                <div class="service-icon">🚗</div>
+                <h3>Passenger Transport</h3>
+                <p>Comfortable and reliable passenger services for your daily commute or special occasions.</p>
+                <ul class="service-list">
+                    <li>City & inter-city travel</li>
+                    <li>Airport transfers</li>
+                    <li>Group & private transport</li>
+                    <li>Corporate travel</li>
+                    <li>Event transportation</li>
+                    <li>City tours</li>
+                </ul>
+            </div>
+
+            <!-- Service Areas -->
+            <div class="service-card">
+                <div class="service-icon">🗺️</div>
+                <h3>Service Areas</h3>
+                <p>We operate across a wide range of locations to ensure we can serve you wherever you need us.</p>
+                <ul class="service-list">
+                    <li>Urban & city centers</li>
+                    <li>Suburban & rural areas</li>
+                    <li>Inter-city & regional routes</li>
+                    <li>VIP protection services</li>
+                    <li>24/7 service availability</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features-content">
+            <h2 class="section-title">Why Choose TransitFlow</h2>
+            <p class="section-subtitle">Our transportation service is built with customers in mind. Here's what makes us different.</p>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h3>On-Time Service</h3>
+                    <p>We value punctuality and ensure you reach your destination when you need to.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Safe Transport</h3>
+                    <p>Experienced drivers and careful handling of both passengers and goods.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Affordable Pricing</h3>
+                    <p>Fair and transparent pricing with no hidden fees.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Friendly Support</h3>
+                    <p>Ready to assist with bookings and answer any questions you may have.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Flexible Options</h3>
+                    <p>Services suited for both individuals and businesses of all sizes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="booking-container">
+            <h2>Ready to Ride?</h2>
+            <p class="booking-subtitle">Book your transportation service today and experience the difference</p>
+            
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Selected Plan</label>
+                    <select id="plan" required>
+                        <option value="">Choose a plan</option>
+                        <option value="35">Standard - $35/hour</option>
+                        <option value="55">Premium - $55/hour</option>
+                        <option value="95">VIP Executive - $95/hour</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" required placeholder="john@example.com">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" required placeholder="+855 12 345 678">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Pickup Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Pickup Time</label>
+                        <input type="time" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Pickup Location</label>
+                    <input type="text" required placeholder="Enter pickup address">
+                </div>
+
+                <div class="form-group">
+                    <label>Drop-off Location</label>
+                    <input type="text" required placeholder="Enter drop-off address">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Estimated Hours</label>
+                        <input type="number" id="hours" min="1" required placeholder="2">
+                    </div>
+                    <div class="form-group">
+                        <label>Service Type</label>
+                        <select required>
+                            <option value="">Select a service</option>
+                            <option>Airport Transfer</option>
+                            <option>Corporate Travel</option>
+                            <option>Event Transportation</option>
+                            <option>City Tours</option>
+                            <option>VIP Protection</option>
+                            <option>24/7 Service</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Additional Details</label>
+                    <textarea rows="4" placeholder="Any special requests or notes..."></textarea>
+                </div>
+
+                <div class="cost-display">
+                    <h3>Estimated Cost</h3>
+                    <div class="cost-amount">$<span id="cost">0</span></div>
+                    <p class="cost-note">Final price may vary based on actual time and distance</p>
+                </div>
+
+                <button type="submit" class="submit-btn">Confirm Booking</button>
+            </form>
+        </div>
+    </section>
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <div class="logo-text">Transit<span>Flow</span></div>
+                </a>
+                <p style="margin-top: 1rem; color: rgba(255, 255, 255, 0.7);">Smart transportation solutions for modern
+                    cities.</p>
+                <div class="social-links">
+                    <a href="#https://www.facebook.com/" class="social-icon" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#https://github.com" class="social-icon" aria-label="Github">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#https://www.youtube.com/" class="social-icon" aria-label="Youtube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#https://www.linkedin.com/" class="social-icon" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/stransportation/pages/stategy.html">Strategy</a></li>
+                    <li><a href="/stransportation/pages/service.html">Services</a></li>
+                    <li><a href="/stransportation/pages/about.html">About Us</a></li>
+                    <li><a href="/stransportation/pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 0.5rem;">
+                    <i class="fas fa-map-marker-alt" style="margin-right: 0.5rem;"></i> Sangkat Tek Thla, Khan
+                    <Ri:viewport>ussey Keo, Phnom Penh</Ri:viewport>
+                </p>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 0.5rem;">
+                    <i class="fas fa-phone" style="margin-right: 0.5rem;"></i> (+855) 81 906 064
+                </p>
+                <p style="color: rgba(255, 255, 255, 0.7);">
+                    <i class="fas fa-envelope" style="margin-right: 0.5rem;"></i> Transitflow@gmail.com
+                </p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 TransitFlow. All rights reserved. | Designed for modern transportation solutions.</p>
+        </div>
+    </footer> 
+</body>
+
+</html>
